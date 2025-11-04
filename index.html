@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>The Gentleman's Cut</title>
+  </head>
+  <body>
+    <nav>
+      <div class="container">
+        <div class="logo">THE GENTLEMAN'S CUT</div>
+        <div class="menu-btn">
+          <div class="bar"></div>
+          <div class="bar"></div>
+          <div class="bar"></div>
+        </div>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#booking">Booking</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+    <div class="sidebar">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#booking">Booking</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1>Timeless Style<br />Modern Touch</h1>
+          <p class="subtitle">
+            Where traditional barbering meets contemporary sophistication.
+            Experience precision cuts, classic shaves, and personalized grooming
+            in an atmosphere of refined elegance.
+          </p>
+          <div class="cta-buttons">
+            <a href="#booking" class="btn-primary">Book Appointment</a>
+            <a href="#services" class="btn-secondary">View Services</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <div class="image-frame"></div>
+          <div class="image-accent"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+      <div class="container">
+        <div class="section-title">
+          <h2>Our Services</h2>
+          <p>Expert grooming tailored to your personal style</p>
+        </div>
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-number">01</div>
+            <h3>Signature Cut</h3>
+            <p>
+              A personalized haircut consultation and precision cut crafted to
+              complement your features and lifestyle. Includes wash, cut, style,
+              and finishing.
+            </p>
+            <div class="service-meta">
+              <span class="service-price">$55</span>
+              <span class="service-duration">45 min</span>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <div class="service-number">02</div>
+            <h3>Traditional Shave</h3>
+            <p>
+              The ultimate shaving experience with hot towels, premium lather,
+              and a straight razor finish. Completed with a soothing aftershave
+              treatment.
+            </p>
+            <div class="service-meta">
+              <span class="service-price">$60</span>
+              <span class="service-duration">50 min</span>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <div class="service-number">03</div>
+            <h3>Beard Grooming</h3>
+            <p>
+              Professional beard trim and shaping with hot towel treatment.
+              Includes conditioning treatment and styling with premium beard
+              oil.
+            </p>
+            <div class="service-meta">
+              <span class="service-price">$40</span>
+              <span class="service-duration">30 min</span>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <div class="service-number">04</div>
+            <h3>The Complete</h3>
+            <p>
+              Our full grooming experience. Signature cut, traditional shave,
+              beard grooming, facial treatment, and a relaxing scalp massage.
+            </p>
+            <div class="service-meta">
+              <span class="service-price">$140</span>
+              <span class="service-duration">90 min</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+      <div class="container">
+        <div class="section-title">
+          <h2>Our Craft</h2>
+          <p>A showcase of precision and artistry</p>
+        </div>
+        <div class="gallery-grid">
+          <div class="gallery-item">
+            <div class="gallery-label">Classic Fade</div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-label">Modern Texture</div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-label">Beard Design</div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-label">Traditional Cut</div>
+          </div>
+          <div class="gallery-item">
+            <div class="gallery-label">Executive Style</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="booking">
+      <div class="container">
+        <div class="section-title">
+          <h2>Book Your Session</h2>
+          <p>Reserve your appointment in three simple steps</p>
+        </div>
+        <div class="booking-container">
+          <div class="progress-bar">
+            <div class="progress-step active" id="indicator-1">
+              <div class="step-circle">1</div>
+              <div class="step-label">Service</div>
+            </div>
+            <div class="progress-step" id="indicator-2">
+              <div class="step-circle">2</div>
+              <div class="step-label">Specialist</div>
+            </div>
+            <div class="progress-step" id="indicator-3">
+              <div class="step-circle">3</div>
+              <div class="step-label">Schedule</div>
+            </div>
+          </div>
+
+          <div class="booking-content">
+            <!-- Step 1 -->
+            <div id="step-1" class="booking-step">
+              <div class="option-card" data-service="signature">
+                <div class="option-header">
+                  <h4>Signature Cut</h4>
+                  <span class="option-price">$55</span>
+                </div>
+                <p class="option-description">
+                  45 minutes • Consultation, precision cut & styling
+                </p>
+              </div>
+              <div class="option-card" data-service="shave">
+                <div class="option-header">
+                  <h4>Traditional Shave</h4>
+                  <span class="option-price">$60</span>
+                </div>
+                <p class="option-description">
+                  50 minutes • Hot towels & straight razor
+                </p>
+              </div>
+              <div class="option-card" data-service="beard">
+                <div class="option-header">
+                  <h4>Beard Grooming</h4>
+                  <span class="option-price">$40</span>
+                </div>
+                <p class="option-description">
+                  30 minutes • Trim, shape & conditioning
+                </p>
+              </div>
+              <div class="option-card" data-service="complete">
+                <div class="option-header">
+                  <h4>The Complete</h4>
+                  <span class="option-price">$140</span>
+                </div>
+                <p class="option-description">
+                  
+                </p>
+              </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div id="step-2" class="booking-step hidden">
+              <div class="option-card" data-barber="james">
+                <div class="option-header">
+                  <h4>James Wellington</h4>
+                  <span style="color: var(--gold)">★ 5.0</span>
+                </div>
+                <p class="option-description">
+                  Master Barber • 15 years<br />Specializes in classic cuts and
+                  traditional shaves
+                </p>
+              </div>
+              <div class="option-card" data-barber="marcus">
+                <div class="option-header">
+                  <h4>Marcus DeLuca</h4>
+                  <span style="color: var(--gold)">★ 4.9</span>
+                </div>
+                <p class="option-description">
+                  Senior Stylist • 10 years<br />Expert in modern fades and
+                  contemporary styles
+                </p>
+              </div>
+              <div class="option-card" data-barber="theo">
+                <div class="option-header">
+                  <h4>Theodore Cross</h4>
+                  <span style="color: var(--gold)">★ 4.8</span>
+                </div>
+                <p class="option-description">
+                  Grooming Specialist • 8 years<br />Focused on beard artistry
+                  and precision detailing
+                </p>
+              </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div id="step-3" class="booking-step hidden">
+              <label
+                style="
+                  display: block;
+                  margin-bottom: 0.5rem;
+                  font-weight: 600;
+                  color: var(--dark);
+                "
+                >Email (we'll send booking details)</label
+              >
+              <input
+                type="email"
+                id="appointment-email"
+                placeholder="you@example.com"
+              />
+
+              <label
+                style="
+                  display: block;
+                  margin-bottom: 0.5rem;
+                  font-weight: 600;
+                  color: var(--dark);
+                "
+                >Select Date</label
+              >
+              <input type="date" id="appointment-date" min="" />
+
+              <label
+                style="
+                  display: block;
+                  margin-bottom: 1rem;
+                  margin-top: 2rem;
+                  font-weight: 600;
+                  color: var(--dark);
+                "
+                >Choose Time</label
+              >
+              <div class="time-grid">
+                <div class="time-slot" data-time="9:00 AM">9:00 AM</div>
+                <div class="time-slot" data-time="10:30 AM">10:30 AM</div>
+                <div class="time-slot" data-time="12:00 PM">12:00 PM</div>
+                <div class="time-slot" data-time="1:30 PM">1:30 PM</div>
+                <div class="time-slot" data-time="3:00 PM">3:00 PM</div>
+                <div class="time-slot" data-time="4:30 PM">4:30 PM</div>
+                <div class="time-slot" data-time="6:00 PM">6:00 PM</div>
+                <div class="time-slot" data-time="7:30 PM">7:30 PM</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="booking-actions">
+            <button class="btn hidden" id="back-button">Back</button>
+            <button class="btn filled" id="next-button" disabled>Next</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <div class="section-title">
+          <h2>Visit Us</h2>
+          <p>Experience refined grooming in the heart of the city</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <h4>Location</h4>
+            <p>456 Madison Avenue<br />New York, NY 10022</p>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <h4>Contact</h4>
+            <p>(212) 555-0187<br />contact@gentlemanscut.com</p>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">🕐</div>
+            <h4>Hours</h4>
+            <p>
+              Mon - Fri: 9 AM - 8 PM<br />Sat: 9 AM - 7 PM<br />Sun: 10 AM - 5
+              PM
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="logo">THE GENTLEMAN'S CUT</div>
+    </footer>
+  </body>
+
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/12.4.0/firebase-app.js";
+    import { getFirestore, collection, addDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/12.4.0/firebase-firestore.js";
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyADb97arh9SofByo3Q0WWdQTMWw-G1ZAgs",
+      authDomain: "cuts-f4580.firebaseapp.com",
+      projectId: "cuts-f4580",
+      storageBucket: "cuts-f4580.firebasestorage.app",
+      messagingSenderId: "727997485873",
+      appId: "1:727997485873:web:11f5c16c2a1892099e5610",
+      measurementId: "G-B4770JP02E"
+    };
+
+    // Initialize Firebase (optional here if you also do it in script.js)
+    const app = initializeApp(firebaseConfig);
+    const db = getFirestore(app);
+
+    // expose if needed
+    window.db = db;
+    window.addDoc = addDoc;
+    window.collection = collection;
+    window.serverTimestamp = serverTimestamp;
+  </script>
+
+  <!-- load your booking script as a module so imports work -->
+  <script type="module" src="script.js"></script>
+</body>
+</html>
